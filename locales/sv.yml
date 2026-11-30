@@ -5,3 +5,10 @@
 # https://translate.discourse.org/
 
 sv:
+  theme_metadata:
+    description: Visa utdrag i ämneslistor
+    settings:
+      enabled_categories: Aktivera utdrag i valda kategorier. Lämna både kategorier och taggar tomma om du vill visa utdrag på alla sidor.
+      enabled_tags: Aktivera utdrag för valda taggar. Lämna både kategorier och taggar tomma om du vill visa utdrag på alla sidor.
+      show_toggle: När utdrag visas kan användarna välja att dölja dem. Funktionen stöds bara i <a href='https://meta.discourse.org/t/upcoming-topic-list-changes-how-to-prepare-themes-and-plugins/343404'>glimmer topic list<a/>
+  show_excerpts: Visa utdrag
